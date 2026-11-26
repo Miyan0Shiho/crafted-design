@@ -1,0 +1,6 @@
+interface:
+  display_name: "界面设计 · 交互与动效"
+  short_description: "设计可打断、可反向和可恢复的状态变化，核查快速输入、手势与返回的连续体验"
+  default_prompt: "使用 $crafted-design-motion 按当前目标完成交互与动效，遵守用户指定的范围、阶段和交付形式。"
+policy:
+  allow_implicit_invocation: true

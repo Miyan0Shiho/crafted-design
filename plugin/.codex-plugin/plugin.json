@@ -1,0 +1,10 @@
+{
+  "name": "crafted-design",
+  "version": "0.5.2",
+  "description": "网页、应用界面与组件设计技能组，共用品味与设计语言基础，包含参考表达、制作、探索、组件、改造、动效、评审、验收和帮助。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "界面设计",
+    "shortDescription": "网页、应用界面与组件的完整设计工作流"
+  }
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "界面设计 · 组件制作"
+  short_description: "从真实对象构造组件和组件家族，完成关键状态、输入和页面环境中的操作循环"
+  default_prompt: "使用 $crafted-design-component 按当前目标完成组件制作，遵守用户指定的范围、阶段和交付形式。"
+policy:
+  allow_implicit_invocation: true

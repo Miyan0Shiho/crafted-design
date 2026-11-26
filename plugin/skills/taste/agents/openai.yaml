@@ -1,0 +1,6 @@
+interface:
+  display_name: "界面设计 · 品味与视觉素养"
+  short_description: "从视觉传达、艺术构成与平面设计知识形成可解释的审美判断，用于界面方向与作品取舍"
+  default_prompt: "使用 $crafted-design:taste 理解当前作品与语境，运用专业知识说明审美判断及取舍。"
+policy:
+  allow_implicit_invocation: true

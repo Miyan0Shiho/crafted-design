@@ -1,0 +1,6 @@
+interface:
+  display_name: "界面设计 · 作品评审"
+  short_description: "依据实际作品诊断结构、风格、工艺与交互，给出有优先级且可执行的评审判断"
+  default_prompt: "使用 $crafted-design:review 按当前目标完成作品评审，遵守用户指定的范围、阶段和交付形式。"
+policy:
+  allow_implicit_invocation: true

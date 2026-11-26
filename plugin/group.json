@@ -1,0 +1,57 @@
+{
+  "name": "crafted-design",
+  "display_name": "界面设计",
+  "scope": "web-app-component",
+  "members": [
+    {
+      "codex": "crafted-design:taste",
+      "shared": "crafted-design-taste",
+      "title": "品味与视觉素养"
+    },
+    {
+      "codex": "crafted-design:language",
+      "shared": "crafted-design-language",
+      "title": "设计语言表达"
+    },
+    {
+      "codex": "crafted-design:design",
+      "shared": "design-crafted-frontends",
+      "title": "完整界面制作"
+    },
+    {
+      "codex": "crafted-design:explore",
+      "shared": "crafted-design-explore",
+      "title": "方向探索"
+    },
+    {
+      "codex": "crafted-design:component",
+      "shared": "crafted-design-component",
+      "title": "组件制作"
+    },
+    {
+      "codex": "crafted-design:refine",
+      "shared": "crafted-design-refine",
+      "title": "界面改造"
+    },
+    {
+      "codex": "crafted-design:motion",
+      "shared": "crafted-design-motion",
+      "title": "交互与动效"
+    },
+    {
+      "codex": "crafted-design:review",
+      "shared": "crafted-design-review",
+      "title": "作品评审"
+    },
+    {
+      "codex": "crafted-design:verify",
+      "shared": "crafted-design-verify",
+      "title": "实际验收"
+    },
+    {
+      "codex": "crafted-design:help",
+      "shared": "crafted-design-help",
+      "title": "使用帮助"
+    }
+  ]
+}

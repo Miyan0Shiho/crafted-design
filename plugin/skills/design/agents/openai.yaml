@@ -1,0 +1,6 @@
+interface:
+  display_name: "界面设计 · 完整界面制作"
+  short_description: "从真实内容形成设计方向，完成网页与应用界面，并用实际渲染和操作核验结果"
+  default_prompt: "使用 $crafted-design:design 按当前目标完成完整界面制作，遵守用户指定的范围、阶段和交付形式。"
+policy:
+  allow_implicit_invocation: true

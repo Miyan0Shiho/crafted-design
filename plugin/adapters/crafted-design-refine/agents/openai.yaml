@@ -1,0 +1,6 @@
+interface:
+  display_name: "界面设计 · 界面改造"
+  short_description: "改进已有网页和应用界面，在项目中落实布局、配色、文案及组件的一致设计"
+  default_prompt: "使用 $crafted-design-refine 按当前目标完成界面改造，遵守用户指定的范围、阶段和交付形式。"
+policy:
+  allow_implicit_invocation: true

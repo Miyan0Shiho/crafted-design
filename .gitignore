@@ -1,0 +1,12 @@
+# Local reference corpus contains third-party snapshots; never publish it.
+plugin/library/assets/corpus/
+plugin/library/references/timehelm.md
+.local/
+work/
+.DS_Store
+__pycache__/
+*.pyc
+.env*
+*.pem
+*.key
+plugin/adapters/design-crafted-frontends/assets

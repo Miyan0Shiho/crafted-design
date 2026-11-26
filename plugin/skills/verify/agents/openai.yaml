@@ -1,0 +1,6 @@
+interface:
+  display_name: "界面设计 · 实际验收"
+  short_description: "通过实际渲染、操作、适配和相关负载核对要求，交付可复查的完成证据与缺口"
+  default_prompt: "使用 $crafted-design:verify 按当前目标完成实际验收，遵守用户指定的范围、阶段和交付形式。"
+policy:
+  allow_implicit_invocation: true

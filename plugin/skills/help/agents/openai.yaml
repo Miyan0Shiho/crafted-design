@@ -1,0 +1,6 @@
+interface:
+  display_name: "界面设计 · 使用帮助"
+  short_description: "说明界面设计技能组的分工和使用方式，按当前任务选择入口并提供自然中文示例"
+  default_prompt: "使用 $crafted-design:help 按当前目标完成使用帮助，遵守用户指定的范围、阶段和交付形式。"
+policy:
+  allow_implicit_invocation: true
