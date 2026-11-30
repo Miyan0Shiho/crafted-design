@@ -44,9 +44,14 @@
       "title": "作品评审"
     },
     {
+      "codex": "crafted-design:performance",
+      "shared": "crafted-design-performance",
+      "title": "运行性能优化"
+    },
+    {
       "codex": "crafted-design:verify",
       "shared": "crafted-design-verify",
-      "title": "实际验收"
+      "title": "真实操作与逻辑验收"
     },
     {
       "codex": "crafted-design:help",

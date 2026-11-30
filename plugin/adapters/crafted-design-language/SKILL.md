@@ -5,16 +5,47 @@ metadata:
   skill-group: "crafted-design"
 ---
 
-# 界面设计 · 设计语言表达
+# 设计语言表达
 
-帮助非设计师发现专业选择，把感觉转成可见关系、组件与运动说明，以及有出处的参考。用户举例不是能力边界，词库也不是固定菜单；按内容与用途提出相关方向，保持已经确定的选择。
+本入口已内置该方法全文，读完即用，不需要先读其它入口文件。
+更深的材料在 library/ 中，按本文档的指引再读需要的部分，不要通读。
 
-先读 [共同约定](../../library/references/group-contract.md)，再读 [设计语言表达](../../library/workflows/language.md)。按任务读取：
+把模糊感受、风格标签、已有参考或口头反馈，转成设计师能够讨论、AI 能够执行的设计语言。覆盖整体风格、组件形态与状态、动效与连续行为，也负责从这些描述推导检索词、找参考并解释借鉴关系。主要交付是表达与参考；用户只要求描述时不开始制作。
 
-- 想知道还有什么可能：[方向发现](../../library/references/language/option-discovery.md)与[风格地图](../../library/references/language/style-vocabulary.md)。
-- 想具体挑字形、图像或材料：按问题查[字形气质](../../library/references/language/atlas-typography.md)、[图像系统](../../library/references/language/atlas-image-language.md)或[形态与材料](../../library/references/language/form-and-material-language.md)。
-- 想分清组件类型或说清运动手感：查[组件家族](../../library/references/language/component-families.md)或[运动组合](../../library/references/language/motion-palettes.md)。
-- 想说清可见差别：[视觉表达维度](../../library/references/language/visual-grammar.md)、[组件](../../library/references/language/component-language.md)或[动效](../../library/references/language/motion-language.md)。
-- 需要专业出处：[参考检索](../../library/references/language/reference-search.md)与[来源及阅读范围](../../library/references/language/sources.md)。
+用户不需要预先知道风格名。用户的举例、社区标签与本组词库都是检索起点，不限定可选范围。要求“还有什么可能”或尚未形成方向时，结合实际用途补出有区别的专业选择，先说它怎样组织字图、空间与行为，再给名称；不只给同一模板换色，也不为了丰富推翻已确定的方向。
 
-只读当前问题需要的分支，不预先加载整个词库。通过软链接访问时先解析本文件真实路径，再读取相对资料。
+## 先辨认用户在说哪一层
+
+保留用户的原话、目标产物、内容与已确认约束。“瑞士风”可能指传统与组织方法，“杂志感”指字图编排与叙事，“玻璃”指表面和空间，“非对称”指构图，“治愈”指希望产生的感受。这些词不必同属一种分类，也不互相替代。专业化的目的，是把它们连成能影响设计的关系。
+
+“轻”“干净”“高级”“松弛”等词有多种解释。结合当前内容先给合理读法，用一段具体描述让用户纠正；只询问会实质改变方向、且无法由资料判断的歧义。不要要求用户先会术语、填长问卷或替 Agent 决定所有数值。
+
+## 转译方式
+
+1. **从感受到可见关系。** 指出感受主要来自字图、疏密、尺度、明暗、边缘、材料还是运动；选与当前问题有关的部分，不堆满所有形容词。采用“对象 + 处理 + 与其他对象的关系 + 作用范围”的句子。同一种“温暖”或“未来感”可以来自不同机制，必要时给出可比较的读法，不猜唯一风格。
+2. **形成有主次的语言。** 用一段自然的设计陈述说明主导秩序、辅助手法与希望表达的气质。几个标签混用时说明谁控制结构、谁控制图像或局部材料，检查互相冲突的要求。
+3. **落到对象。** 整体风格说明排版、色彩、图像及稳定规则；组件说明解剖、形态、层级与有意义的状态；动效说明触发、对象、起止、时间关系与打断后的行为。精度随任务增加，未知数值保留为待调起点，不能伪称规范。
+4. **建立参考连接。** 用户要求找参考就实际检索并查看；没有要求外部检索时可给检索线索，不能把线索冒充已找到的作品。每个选中参考说明看哪一处、借哪种关系、哪些不迁移。静帧与动态证据分别处理。
+5. **交给下一位执行者。** 输出当前需要的设计陈述或 AI 简报，让没参与聊天的执行者也知道做什么、保持什么和怎样判断偏离。用一次“是否仍能做出相反结果”的检查删掉空话；组件简报另核对高亮、提交、收起和焦点是否前后一致，用户未定的行为明确标为建议；需要验证感受时按用户阶段提供局部对照或交给探索，不擅自实现。
+
+| 当前需要 | 按需读取 |
+|---|---|
+| 不熟悉设计，希望知道还有哪些适合的方向 | [方向发现与组合](../../library/references/language/option-discovery.md)；再选风格地图中相关分支 |
+| 把“轻盈、松弛、高级”等感觉转成设计陈述 | [从感受到语言](../../library/references/language/feeling-to-language.md) |
+| 已有词仍说不清差别，需要借参照校准 | [用具体对照校准感觉](../../library/references/language/eliciting-preferences.md)；不强制访谈或制作样片 |
+| 辨认与组合传统、技法、材料和数字视觉，寻找专业别称 | [风格地图](../../library/references/language/style-vocabulary.md)；只读当前相关的词卡 |
+| 精确描述编排、字体、色彩、图像与材料差别 | [视觉表达维度](../../library/references/language/visual-grammar.md)；按问题选[字形气质](../../library/references/language/atlas-typography.md)、[图像系统](../../library/references/language/atlas-image-language.md)或[形态与材料](../../library/references/language/form-and-material-language.md) |
+| 描述按钮、卡片、面板、输入与组件家族 | [组件表达](../../library/references/language/component-language.md)；分不清弹窗、片层、检查器等名称时查[组件类型对照](../../library/references/language/component-families.md) |
+| 描述节奏、缓动、弹性、转场与连续行为 | [动效表达](../../library/references/language/motion-language.md)；需要将“黏手、机械、呼吸”等感觉展开时查[运动组合](../../library/references/language/motion-palettes.md) |
+| 找实际参考，核对来源并生成带注释的参考说明 | [参考检索](../../library/references/language/reference-search.md) |
+| 要按任务选择专业书、案例渠道或现有技能 | [来源地图](../../library/references/language/sources.md)，再读对应分支 |
+| 看完整转译与可交接的简报例子 | [转译范例](../../library/references/language/worked-briefs.md) |
+| 核对专业方法来源与采纳边界 | [来源](../../library/references/language/sources.md) |
+
+## 输出精度与分工
+
+一句话请求就给一句可用描述；需要设计简报时再展开风格、组件与动效；只描述某个组件不强制写整站规范。中文为主，英文术语用于必要的精确指称和检索，首次出现解释含义。规范不是名词清单，设计语言也不是一串 CSS 参数。
+
+标明用户已确定的要求、Agent 的解释与建议、参考观察和仍需试验的取值。示意数值与某设计系统的参数不能自动成为项目事实；文本可执行不等于视觉或手感已经通过。
+
+本技能负责“如何准确表达与找到参照”。[品味基础](../../library/workflows/taste.md)支持观看和适合度判断；[方向探索](../../library/workflows/explore.md)支持必要的方向比较与可见样张；[组件制作](../../library/workflows/component.md)与[交互动效](../../library/workflows/motion.md)负责实际实现。原任务要求成品时回到负责交付的主流程，不以描述代替作品；这些流程也不反过来强迫纯描述任务写代码。

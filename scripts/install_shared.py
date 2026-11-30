@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Link the ten shared adapters without copying or overwriting existing skills."""
+"""Link the shared adapters listed in group.json without copying or overwriting existing skills."""
 import argparse,json
 from pathlib import Path
 

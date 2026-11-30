@@ -1,0 +1,6 @@
+interface:
+  display_name: "界面设计 · 运行性能优化"
+  short_description: "实测加载、响应与资源瓶颈，实施优化并复测完整任务和视觉效果，保留证据与未测范围"
+  default_prompt: "使用 $crafted-design-performance 按当前任务优化运行性能并验证结果。"
+policy:
+  allow_implicit_invocation: true
