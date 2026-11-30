@@ -60,7 +60,7 @@ python3 scripts/install_shared.py --dest ~/.agents/skills
 
 ## 内容与方法
 
-共同知识在 `plugin/library/` 单一维护，但**入口不再是指向 library 的存根**：每个 SKILL.md 由 `scripts/build_skill_entries.py` 内联对应方法的全文（design 约 196 行、taste 约 90 行），调用一次就加载工艺本身，而不是目录。更深材料才按需读取。
+共同知识在 `plugin/library/` 单一维护，但**入口不再是指向 library 的存根**：每个 SKILL.md 由 `scripts/build_skill_entries.py` 内联对应方法的全文（design 约 238 行、taste 约 70 行），调用一次就加载工艺本身，而不是目录。更深材料才按需读取。
 
 这项改动针对一个具体失败模式：入口只写“先读 X”，Agent 读完这一跳就停下，用模型默认审美把工作做完。0.8.0 起，`design` 入口自带视觉传达、构图、字阶、色彩职责、动效时长、反默认清单与交付证据表；`taste` 入口自带五条判断与分析分层。
 
