@@ -1,6 +1,6 @@
 {
   "name": "crafted-design",
-  "version": "0.8.2",
+  "version": "0.8.3",
   "description": "网页、应用界面与组件设计技能组，以视觉传达、图像与动效组织信息，包含视觉打磨、多轮独立审查、性能优化与真实操作验收。",
   "skills": "./skills/",
   "interface": {
